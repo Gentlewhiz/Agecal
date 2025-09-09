@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overscroll-behavior: none;
+}
+:root{
+    /* primary-color */
+    --Purple:hsl(259, 100%, 65%);
+    --Light_red:hsl(0, 100%, 67%);
+    /* Neutral-color */
+    --White: hsl(0, 0%, 100%);
+    --Off_white: hsl(0, 0%, 94%);
+    --Light_grey: hsl(0, 0%, 86%);
+    --Smokey_grey: hsl(0, 1%, 44%);
+    --Off_black: hsl(0, 0%, 8%);
+}
+body{
+    font-family:"Poppins";
+    font-weight: 700;
+    background:var(--Off_white);
+}
+.container{
+    margin:2% auto;
+    width: 60%;
+    background: var(--White);
+    margin-top: 15%;
+    padding:2rem 2rem 2rem 2rem;
+    border-radius: 10px;
+    border-bottom-right-radius:70px;
+}
+.date-container {
+    display: flex;
+    gap: 20px;
+    
+}
+.date-input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+.date-input label{
+    font-size: 12px;
+    font-weight: bold;
+    color:var(--Smokey_grey);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+.date-input input{
+    width:50%;
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+}
+.date-input #error{
+    color: var(--Light_red);
+    font-size: small;
+    display: none;
+}
+.date-input input:hover{
+    border: 1px solid var(--Purple);
+}
+.arrow{
+    margin:2rem 0rem 1rem 0rem;
+}
+.box{
+    width:84%;
+    height: 1px;
+    background: var(--Smokey_grey);
+    margin-top: 2rem;
+}
+button{
+    background: var(--Purple);
+    border: none;
+    padding: 0.4rem;
+    border-radius: 50px;
+    position: relative;
+    left:35rem;
+    margin-top: -30px;
+}
+button:hover{
+    background: var(--Off_black);
+}
+.date-input p{
+    color: var(--Light_red);
+}
+.result{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height:1;
+}
+.result p{
+    font-size: 32px;
+    font-weight: bold;
+    color:var(--Off_black);
+    margin-bottom: 0.2rem;
+    font-style: italic;
+}
+.result p span{
+    color: var(--Purple);
+}
+@media (min-width:375px) and (max-width:800px){
+    .date-container {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    .date-input {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .date-input label {
+        font-size: 12px;
+        font-weight: bold;
+        color:var(--Smokey_grey);
+        margin-bottom: 5px;
+        text-transform: uppercase;
+    }
+    .date-input input {
+        width: 60px;
+        padding: 10px;
+        font-size: 16px;
+        text-align: center;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        outline: none;
+    }
+    button{
+        left:4rem;
+        height: 20%;
+    }
+    
+
+
+    
+}
